@@ -31,6 +31,20 @@
                 "notes": "Not based on ASR"
             },
             {
+                "name": "Ciada",
+                "url": "https://github.com/moglearn/ciada",
+                "algo": "Neural network",
+                "granularity": "phoneme",
+                "lang": "1,000+ (102 built in)",
+                "interface": "CLI, LIB, Web",
+                "codelang": "Python, JavaScript",
+                "lic": "Apache",
+                "doc": "Y",
+                "ml": "N",
+                "active": "Y",
+                "notes": "No pronunciation dictionary needed; 21 MB, runs on a CPU; TextGrid output"
+            },
+            {
                 "name": "CMU Sphinx",
                 "url": "http://cmusphinx.sourceforge.net/",
                 "algo": "HMM (own), RNN",

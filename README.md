@@ -77,6 +77,7 @@ You can also download the [raw data file in JSON format](data.json).
 | Name | Algorithm | Finest Supported Granularity | Supported Language(s) | Interface | Code Language(s) | License | Documentation | Mailing List/Forum | Active | Notes |
 | ---- | --------- | ---------------------------- | --------------------- | --------- | ---------------- | ------- | ------------- | ------------------ | ------ | ----- |
 | [aeneas](https://www.readbeyond.it/aeneas/) | DTW | word | 30+ | CLI, LIB, Web | Python, C | AGPL | Y | Y | Y | Not based on ASR |
+| [Ciada](https://github.com/moglearn/ciada) | Neural network | phoneme | 1,000+ (102 built in) | CLI, LIB, Web | Python, JavaScript | Apache | Y | N | Y | No pronunciation dictionary needed; 21 MB, runs on a CPU; TextGrid output |
 | [CMU Sphinx](http://cmusphinx.sourceforge.net/) | HMM (own), RNN | phoneme | 11 | CLI, LIB | C, Java, Python | MIT-like | Y | Y | Y |  |
 | [CTC segmentation](https://github.com/lumaku/ctc-segmentation) | RNN | phoneme | English, German, Chinese, French | CLI | Python | Apache | Y | N | Y | Can be extended to any other language where an ASR model is available |
 | [DARLA](http://darla.dartmouth.edu/cave) | HMM (HTK) | phoneme | English | Web | ? | ? | Y | N | N? | Based on Prosodylab-Aligner or YouTube ASR |
