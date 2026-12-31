@@ -2,8 +2,8 @@
 
 A collection of links and notes on forced alignment tools
 
-* Version: 1.0.13
-* Date: 2026-11-04
+* Version: 1.0.14
+* Date: 2026-12-31
 * Maintainer: [Alberto Pettarin](http://www.albertopettarin.it/) ([contact](http://www.albertopettarin.it/contact.html))
 * License: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode)
 
@@ -77,7 +77,7 @@ You can also download the [raw data file in JSON format](data.json).
 | Name | Algorithm | Finest Supported Granularity | Supported Language(s) | Interface | Code Language(s) | License | Documentation | Mailing List/Forum | Active | Notes |
 | ---- | --------- | ---------------------------- | --------------------- | --------- | ---------------- | ------- | ------------- | ------------------ | ------ | ----- |
 | [aeneas](https://www.readbeyond.it/aeneas/) | DTW | word | 30+ | CLI, LIB, Web | Python, C | AGPL | Y | Y | Y | Not based on ASR |
-| [Ciada](https://github.com/moglearn/ciada) | Neural network | phoneme | 1,000+ (102 built in) | CLI, LIB, Web | Python, JavaScript | Apache | Y | N | Y | No pronunciation dictionary needed; 21 MB, runs on a CPU; TextGrid output |
+| [Ciada](https://github.com/moglearn/ciada) | NN | phoneme | 102 | CLI, LIB, Web | Python, JavaScript | Apache | Y | N | Y | Can be extended to other languages (1000+), no pronunciation dictionary needed |
 | [CMU Sphinx](http://cmusphinx.sourceforge.net/) | HMM (own), RNN | phoneme | 11 | CLI, LIB | C, Java, Python | MIT-like | Y | Y | Y |  |
 | [CTC segmentation](https://github.com/lumaku/ctc-segmentation) | RNN | phoneme | English, German, Chinese, French | CLI | Python | Apache | Y | N | Y | Can be extended to any other language where an ASR model is available |
 | [DARLA](http://darla.dartmouth.edu/cave) | HMM (HTK) | phoneme | English | Web | ? | ? | Y | N | N? | Based on Prosodylab-Aligner or YouTube ASR |
@@ -89,7 +89,7 @@ You can also download the [raw data file in JSON format](data.json).
 | [LaBB-CAT](http://labbcat.sourceforge.net/) | HMM (HTK) | phoneme | English | Web | Java | GPL | Y | Y | Y |  |
 | [MAUS](https://www.phonetik.uni-muenchen.de/forschung/Verbmobil/VM14.7eng.html) | HMM (HTK) | phoneme | 21 | CLI, Web | C | All rights reserved | README | Y | Y |  |
 | [Montreal Forced Aligner](https://montrealcorpustools.github.io/Montreal-Forced-Aligner/) | HMM (Kaldi) | phoneme | 40+ | CLI | Python | MIT | Y | Y | Y |  |
-| [nyra forced aligner](https://github.com/nyrahealth/nyra-forced-aligner) | HMM (own), WavLM features | phoneme | English | CLI, LIB | Python | MIT (code), non-commercial (models) | Y | N | Y | Aligns fillers, laughter and other vocal sounds as explicit units; noise-robust; built for conversational and disfluent speech |
+| [nyra forced aligner](https://github.com/nyrahealth/nyra-forced-aligner) | HMM (own), WavLM features | phoneme | English | CLI, LIB | Python | MIT (code), non-commercial (models) | Y | N | Y |  |
 | [Penn Forced Aligner (P2FA)](https://www.ling.upenn.edu/phonetics/old_website_2015/p2fa/) | HMM (HTK) | phoneme | English | CLI, Web | Python | ? | README, Tutorial | N | N? |  |
 | [Prosodylab-Aligner](http://prosodylab.org/tools/aligner/) | HMM (HTK) | phoneme | English | CLI | Python | MIT | README, Tutorial | N | Y | Can train other languages |
 | [SailAlign](https://github.com/nassosoassos/sail_align) | HMM (HTK) | phoneme | English, Greek, Spanish | CLI | Perl | GPL | README | N | N? |  |
@@ -106,6 +106,7 @@ You can also download the [raw data file in JSON format](data.json).
 * LIB: library callable by third party software
 * MFCC: [Mel-frequency Cepstral Coefficients](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum)
 * MIT: [MIT License](https://opensource.org/licenses/MIT)
+* NN: [Neural Network](https://en.wikipedia.org/wiki/Neural_network)
 * RNN: [Recurrent Neural Network](https://en.wikipedia.org/wiki/Recurrent_neural_network)
 * WavLM: [WavLM](https://arxiv.org/pdf/2110.13900)
 * Web: Web-based graphical interface, local and/or remote

@@ -33,16 +33,16 @@
             {
                 "name": "Ciada",
                 "url": "https://github.com/moglearn/ciada",
-                "algo": "Neural network",
+                "algo": "NN",
                 "granularity": "phoneme",
-                "lang": "1,000+ (102 built in)",
+                "lang": "102",
                 "interface": "CLI, LIB, Web",
                 "codelang": "Python, JavaScript",
                 "lic": "Apache",
                 "doc": "Y",
                 "ml": "N",
                 "active": "Y",
-                "notes": "No pronunciation dictionary needed; 21 MB, runs on a CPU; TextGrid output"
+                "notes": "Can be extended to other languages (1000+), no pronunciation dictionary needed"
             },
             {
                 "name": "CMU Sphinx",
@@ -210,7 +210,7 @@
                 "doc": "Y",
                 "ml": "N",
                 "active": "Y",
-                "notes": "Aligns fillers, laughter and other vocal sounds as explicit units; noise-robust; built for conversational and disfluent speech"
+                "notes": ""
             },
             {
                 "name": "Penn Forced Aligner (P2FA)",
@@ -322,6 +322,12 @@
                 "notes": ""
             },
             {
+                "abbr": "HMM",
+                "text": "Hidden Markov Model",
+                "url": "https://en.wikipedia.org/wiki/Hidden_Markov_model",
+                "notes": ""
+            },
+            {
                 "abbr": "MFCC",
                 "text": "Mel-frequency Cepstral Coefficients",
                 "url": "https://en.wikipedia.org/wiki/Mel-frequency_cepstrum",
@@ -334,9 +340,9 @@
                 "notes": ""
             },
             {
-                "abbr": "HMM",
-                "text": "Hidden Markov Model",
-                "url": "https://en.wikipedia.org/wiki/Hidden_Markov_model",
+                "abbr": "NN",
+                "text": "Neural Network",
+                "url": "https://en.wikipedia.org/wiki/Neural_network",
                 "notes": ""
             },
             {
